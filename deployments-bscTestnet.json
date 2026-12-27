@@ -1,0 +1,10 @@
+{
+  "network": "bscTestnet",
+  "chainId": 97,
+  "veilVest": "0x500052d61c3cf2da9065e2c1136937bdc605d52e",
+  "confidentialToken": "0xbD875FBC6048461f703691793049Da082CeF9e78",
+  "deployTx": "0x7250dc3c33367be18f233abf939b57e4fcc7ae027915106e8f2f9785b42eb335",
+  "deployer": "0x4678d4D694AF1a83AAA1ada6646392027Ce66c4d",
+  "deployedAt": "2026-12-26T10:15:15.164Z",
+  "note": "v2 with ERC-7984 settlement; v1 0x341c133fe6b5a2ac083f720843a12a264aec24b2 superseded"
+}
