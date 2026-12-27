@@ -3,6 +3,7 @@ import {
   createWalletClient,
   custom,
   defineChain,
+  fallback,
   http,
   type Address,
   type Hash,
@@ -26,7 +27,14 @@ export const bscTestnet = defineChain({
   testnet: true,
 });
 
-export const publicClient = createPublicClient({ chain: bscTestnet, transport: http() });
+export const publicClient = createPublicClient({
+  chain: bscTestnet,
+  transport: fallback([
+    http('https://data-seed-prebsc-1-s1.bnbchain.org:8545'),
+    http('https://data-seed-prebsc-2-s1.bnbchain.org:8545'),
+    http('https://bsc-testnet-rpc.publicnode.com'),
+  ]),
+});
 
 export const veilVestAbi = [
   {
